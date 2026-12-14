@@ -1,0 +1,25 @@
+{
+  "python_files_compiled": 27,
+  "python_compile_errors": [],
+  "multi_step_test": {
+    "question": "Which models are used for brain tumor segmentation and what datasets are used to evaluate them?",
+    "subquestions": [
+      "Which models or architectures are reported for brain tumor segmentation?",
+      "Which datasets or image collections are used to train or evaluate models for brain tumor segmentation?"
+    ],
+    "passed": true
+  },
+  "claim_verifier_test": {
+    "claim": "DenseNet121 achieved 99% accuracy.",
+    "evidence_claim": "DenseNet121 achieved 90% accuracy.",
+    "unsupported_count": 1,
+    "passed": true
+  },
+  "contradiction_test": {
+    "classification": "POTENTIAL NUMERICAL CONFLICT \u2014 manual scope check required",
+    "passed": true
+  },
+  "transformer_training_executed": false,
+  "resource_ablation_executed": false,
+  "limitations": "Transformers, datasets, sentence-transformers and Streamlit are not installed in the packaging runtime; transformer fine-tuning and full application runtime remain to be executed on the user's Windows environment."
+}

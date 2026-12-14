@@ -1,0 +1,30 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Temporary files
+.pytest_cache/
+*.log
+.DS_Store
+Thumbs.db
+
+# Generated data and local database
+data/raw/
+data/cache/
+*.db
+*.sqlite
+*.sqlite3
+
+# Model weights
+models/
+
+# IDE
+.vscode/

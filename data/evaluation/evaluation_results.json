@@ -1,0 +1,1403 @@
+{
+    "summary": {
+        "total_questions": 50,
+        "evaluated_questions": 50,
+        "successful_questions": 50,
+        "failed_questions": 0,
+        "average_token_f1": 0.3339,
+        "average_response_time_seconds": 21.19,
+        "source_retrieval_rate": 0.0,
+        "source_page_retrieval_rate": 0.64,
+        "evaluation_note": "Token F1 is an automatic lexical-overlap metric, not a human-verified correctness score. Source and page rates measure retrieval, not answer validity."
+    },
+    "results": [
+        {
+            "id": 1,
+            "question": "What is the main objective of the research paper?",
+            "expected_answer": "The paper explores automated brain tumor detection and segmentation from MRI images using deep learning techniques, particularly CNN-based approaches.",
+            "generated_answer": "The main objective of the research paper is to provide a primer on pain neuroimaging for beginners and non-imagers, focusing on the methods and procedures used in pain neuroimaging studies. The paper aims to clarify the details of task design, including instructions, counterbalancing schemes, and task timing, to ensure external replication and evaluation of potential confounds. Additionally, the paper discusses the platform used for experimental programming and how subjects provided responses, emphasizing the importance of earlier pilot testing to inform task design decisions.",
+            "token_f1": 0.0577,
+            "response_time_seconds": 22.33,
+            "expected_source_file": "sample.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble"
+            ],
+            "retrieved_pages": [
+                7,
+                7,
+                8
+            ],
+            "status": "success",
+            "expected_database_title": "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+            "corrected_source_found": false,
+            "corrected_page_found": false
+        },
+        {
+            "id": 2,
+            "question": "Which deep learning architecture is highlighted in the paper title?",
+            "expected_answer": "VGG16, a convolutional neural network architecture.",
+            "generated_answer": "The deep learning architecture highlighted in the paper title is VGG16.",
+            "token_f1": 0.2353,
+            "response_time_seconds": 20.31,
+            "expected_source_file": "sample.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques"
+            ],
+            "retrieved_pages": [
+                9,
+                6,
+                2,
+                2,
+                2
+            ],
+            "status": "success",
+            "expected_database_title": "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+            "corrected_source_found": false,
+            "corrected_page_found": false
+        },
+        {
+            "id": 3,
+            "question": "What does mean Intersection over Union (mIoU) measure?",
+            "expected_answer": "mIoU measures the overlap between a predicted segmentation map and the ground-truth segmentation map.",
+            "generated_answer": "Mean Intersection over Union (mIoU) measures the overlap between the predicted segmentation map and the ground truth segmentation map. It is a standard evaluation metric for segmentation tasks. A low mIoU indicates poor segmentation, suggesting that the model has difficulty accurately detecting and classifying the objects in the image. The mIoU is calculated as the ratio of the intersection area to the union area of the predicted and ground truth segmentation maps. A value of 1 represents perfect overlap, while a value of 0 indicates no overlap.",
+            "token_f1": 0.2941,
+            "response_time_seconds": 23.81,
+            "expected_source_file": "sample.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16"
+            ],
+            "retrieved_pages": [
+                10,
+                1,
+                10,
+                16,
+                1
+            ],
+            "status": "success",
+            "expected_database_title": "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 4,
+            "question": "Which dataset is mentioned for training and evaluating the brain tumor detection model?",
+            "expected_answer": "The paper mentions the annotated BRATS 2020 dataset.",
+            "generated_answer": "The dataset mentioned for training and evaluating the brain tumor detection model is the BRATS (Brain Tumor Analysis and Segmentation) dataset. Specifically, the evidence provided in [S1] states that the model was tested on three versions of the BRATS data, showing the best results on the latest data. Additionally, the evidence in [S2] mentions that the dataset used for this investigation was the RSNA-MICCAI brain tumor radiogenic classification competition dataset, which includes MRI images of brain tumors. The BRATS dataset is specifically noted as being used for this purpose, indicating that it was the dataset that was utilized for training and evaluating the model.",
+            "token_f1": 0.0885,
+            "response_time_seconds": 26.95,
+            "expected_source_file": "sample.pdf",
+            "expected_source_page": 3,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16"
+            ],
+            "retrieved_pages": [
+                3,
+                3,
+                9,
+                26
+            ],
+            "status": "success",
+            "expected_database_title": "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 5,
+            "question": "What is the purpose of the U-Net architecture in medical image segmentation?",
+            "expected_answer": "U-Net uses an encoder-decoder architecture with skip connections to retain high-resolution features and is used for medical image segmentation, including brain tumor segmentation.",
+            "generated_answer": "The U-Net architecture in medical image segmentation serves several key purposes:\n\n1. **Feature Extraction**: U-Net is designed to extract features from the input image, which is crucial for tasks like brain tumor segmentation. It achieves this by using a combination of convolutional and transposed convolutional layers, which allows it to learn hierarchical representations of the image.\n\n2. **Skip Connections**: U-Net includes skip connections that help retain high-resolution features while reducing the spatial dimensions. This is particularly useful in medical imaging where maintaining the spatial resolution is important for accurate segmentation.\n\n3. **Region Growing**: U-Net uses a region growing approach to segment the image. It starts with a seed point and grows the region by adding neighboring pixels that are similar to the seed in terms of intensity or texture. This method is effective for homogeneous regions but can be sensitive to noise or other variations in the image.\n\n4. **Convolutional Layers**: U-Net consists entirely of convolutional layers, which are highly effective for tasks like image segmentation. Unlike fully connected layers, convolutional layers can be applied to small",
+            "token_f1": 0.201,
+            "response_time_seconds": 41.64,
+            "expected_source_file": "sample.pdf",
+            "expected_source_page": 10,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble"
+            ],
+            "retrieved_pages": [
+                10,
+                10,
+                6,
+                3,
+                16
+            ],
+            "status": "success",
+            "expected_database_title": "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 6,
+            "question": "How does a CNN classify an MRI image as tumor or non-tumor?",
+            "expected_answer": "Convolutional layers extract image features, and fully connected layers use those features to produce class scores for tumor and non-tumor classification.",
+            "generated_answer": "A CNN classifies an MRI image as tumor or non-tumor through the following steps:\n\n1. **Feature Extraction**: The CNN extracts features from the MRI image, which are then used to determine the likelihood of the image containing a tumor. This is achieved by applying convolutional layers to the input image, which learn to identify key features such as edges, textures, and other patterns that are indicative of tumors.\n\n2. **Fully Connected Layers**: After feature extraction, the CNN uses a series of fully connected layers to classify the image. The fully connected layers compute a score for each class (e.g., \"Tumor\" or \"Non-Tumor\"), and the final classification is based on these scores.\n\n3. **Binary Classification**: The CNN outputs a binary classification (tumor vs. non-tumor) for each MRI slice, providing a decision that can help doctors assess whether further investigation or intervention is needed. This binary classification is based on the scores computed by the fully connected layers.\n\n4. **Evaluation Metrics**: To measure the performance of the CNNs in detecting tumors, several evaluation metrics were",
+            "token_f1": 0.1809,
+            "response_time_seconds": 33.0,
+            "expected_source_file": "sample.pdf",
+            "expected_source_page": 11,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble"
+            ],
+            "retrieved_pages": [
+                11,
+                11,
+                2,
+                2
+            ],
+            "status": "success",
+            "expected_database_title": "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 7,
+            "question": "How many raw MRI images does the paper mention in its dataset?",
+            "expected_answer": "The paper mentions 253 raw MRI images.",
+            "generated_answer": "The paper mentions 253 raw MRI images in its dataset.",
+            "token_f1": 0.8235,
+            "response_time_seconds": 15.01,
+            "expected_source_file": "sample.pdf",
+            "expected_source_page": 21,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach"
+            ],
+            "retrieved_pages": [
+                21,
+                4,
+                2,
+                3,
+                3
+            ],
+            "status": "success",
+            "expected_database_title": "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 8,
+            "question": "Where were the MRI images in the dataset obtained from?",
+            "expected_answer": "The paper states that the images came from Kaggle brain MRI datasets.",
+            "generated_answer": "The MRI images in the dataset were obtained from the INMOL hospital and the General Hospital in Lahore, Pakistan. These images were collected under the careful supervision of experienced radiologists and were meticulously prepared to meet the necessary standards for research and analysis.",
+            "token_f1": 0.1818,
+            "response_time_seconds": 20.62,
+            "expected_source_file": "sample.pdf",
+            "expected_source_page": 21,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences"
+            ],
+            "retrieved_pages": [
+                6,
+                9,
+                6,
+                26,
+                5
+            ],
+            "status": "success",
+            "expected_database_title": "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 9,
+            "question": "What average accuracy does the paper report for brain tumor identification?",
+            "expected_answer": "The paper reports an average accuracy of up to 97% in its discussion.",
+            "generated_answer": "The paper reports an average accuracy of up to 97% for brain tumor identification.",
+            "token_f1": 0.7407,
+            "response_time_seconds": 15.94,
+            "expected_source_file": "sample.pdf",
+            "expected_source_page": 26,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble"
+            ],
+            "retrieved_pages": [
+                21,
+                26,
+                3,
+                4
+            ],
+            "status": "success",
+            "expected_database_title": "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 10,
+            "question": "What accuracy results are reported for GoogLeNet and AlexNet?",
+            "expected_answer": "The paper reports 80% accuracy for GoogLeNet and 75% for AlexNet.",
+            "generated_answer": "GoogLeNet and AlexNet both show promising results in the context of computer-aided diagnostic systems for early cancer detection. Specifically:\n\n- GoogLeNet achieved an accuracy rate of 80% with GoogLeNet and 75% with AlexNet.\n- AlexNet showed similar results, achieving an accuracy rate of 80% with GoogLeNet and 75% with AlexNet.\n\nThese models are highlighted as valuable tools in the development of computer-aided diagnostic systems, indicating that they have the potential to improve accuracy rates in cancer detection. The evidence suggests that as deep learning models continue to evolve, accuracy rates are expected to improve, leading to more widespread deployment of such systems in clinical settings.",
+            "token_f1": 0.1379,
+            "response_time_seconds": 34.6,
+            "expected_source_file": "sample.pdf",
+            "expected_source_page": 28,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+                "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach"
+            ],
+            "retrieved_pages": [
+                28,
+                14,
+                4,
+                3,
+                3
+            ],
+            "status": "success",
+            "expected_database_title": "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 11,
+            "question": "Which three CNN models are evaluated for detecting thoracic pathology diseases in chest X-rays?",
+            "expected_answer": "DenseNet121, ResNet50, and EfficientNetB1.",
+            "generated_answer": "The three convolutional neural network (CNN) models evaluated for detecting thoracic pathology diseases in chest X-rays are DenseNet121, ResNet50, and EfficientNetB1. These models were used to precisely detect 14 types of thoracic pathology diseases from chest radiography images.",
+            "token_f1": 0.186,
+            "response_time_seconds": 16.25,
+            "expected_source_file": "Paper1.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques"
+            ],
+            "retrieved_pages": [
+                1,
+                13,
+                3
+            ],
+            "status": "success",
+            "expected_database_title": "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 12,
+            "question": "How many thoracic pathology disease class labels does the study aim to detect?",
+            "expected_answer": "The study aims to detect 14 thoracic pathology disease class labels.",
+            "generated_answer": "The study aims to detect 14 class labels of thoracic pathology diseases based on chest radiography.",
+            "token_f1": 0.7407,
+            "response_time_seconds": 13.99,
+            "expected_source_file": "Paper1.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+                "AI-MARRVEL — A Knowledge-Driven AI System for Diagnosing Mendelian Disorders Dongxue Mao, Ph.D.1,2,3, Chaozhong Liu, Ph.D.3,4, Linhua Wang, Ph.D.3,4, Rami AI-Ouran,",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation"
+            ],
+            "retrieved_pages": [
+                1,
+                4,
+                11,
+                16,
+                14
+            ],
+            "status": "success",
+            "expected_database_title": "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 13,
+            "question": "Which chest X-ray dataset is used, and how many images does it contain according to the abstract?",
+            "expected_answer": "The study uses the Chest X-ray14 dataset containing 112,120 chest X-ray images.",
+            "generated_answer": "According to the abstract, the chest X-ray dataset used in the research is the NIH Chest X-ray TFRecords dataset. The dataset consists of 112,120 frontal view chest X-ray images of 30,805 unique patients.",
+            "token_f1": 0.4151,
+            "response_time_seconds": 22.11,
+            "expected_source_file": "Paper1.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques"
+            ],
+            "retrieved_pages": [
+                5,
+                4,
+                7,
+                3,
+                7
+            ],
+            "status": "success",
+            "expected_database_title": "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 14,
+            "question": "Which model performed best among the three evaluated models, and what AUROC scores did it obtain for hernia and emphysema?",
+            "expected_answer": "DenseNet121 performed best. Its AUROC scores were 0.9450 for hernia and 0.9120 for emphysema.",
+            "generated_answer": "The model that performed best among the three evaluated models (DenseNet121, ResNet50, and EfficientNetB1) was DenseNet121. It achieved AUROC scores of 0.9450 for hernia and 0.9120 for emphysema. This model outperformed the other two models in terms of AUROC scores.",
+            "token_f1": 0.4828,
+            "response_time_seconds": 21.58,
+            "expected_source_file": "Paper1.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques"
+            ],
+            "retrieved_pages": [
+                1,
+                1,
+                3,
+                4,
+                11
+            ],
+            "status": "success",
+            "expected_database_title": "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 15,
+            "question": "Which model does the osteoporosis study propose using transfer learning?",
+            "expected_answer": "The study proposes ResNet-50 with transfer learning.",
+            "generated_answer": "The osteoporosis study proposes a deep learning model using transfer learning. Specifically, the study mentions that a deep learning model was developed by Tsai et al. 39, which used chest X-ray images to find osteoporosis cases with a 75.3% accuracy. This model demonstrated a greater all-cause mortality risk for people with osteoporosis due to its ability to detect the condition early. The model's performance surpassed traditional machine learning methods and the Osteoporosis Self-Assessment Tool (OSAT). The study suggests that while the model's reliance on past data and lack of model interpretability limit its therapeutic application, additional studies are needed to show its usefulness in different patient groups and to make it clear for healthcare workers in real settings.",
+            "token_f1": 0.0909,
+            "response_time_seconds": 19.49,
+            "expected_source_file": "Paper2.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach"
+            ],
+            "retrieved_pages": [
+                4,
+                1
+            ],
+            "status": "success",
+            "expected_database_title": "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 16,
+            "question": "What accuracy did the fine-tuned ResNet-50 model achieve for osteoporosis classification?",
+            "expected_answer": "The fine-tuned ResNet-50 model achieved 90% accuracy.",
+            "generated_answer": "The fine-tuned ResNet-50 model achieved an accuracy of 90% for osteoporosis classification. This result exceeded all alternative models tested, including VGG-16 with 88% accuracy using fine-tuning, 80% without fine-tuning, a 3-layer CNN at 66%, ResNet-18 at 79%, and non-fine-tuned ResNet-50 at 83%. The clinical value of the ResNet-50 model stems from its high accuracy, strong sensitivity, and specificity rates. The detection reliability of osteoporosis by the deep transfer learning CNN ResNet-50 has been proven through these findings, which provide healthcare practitioners with an effective diagnostic tool for early detection and prevention of fractures.",
+            "token_f1": 0.1579,
+            "response_time_seconds": 20.61,
+            "expected_source_file": "Paper2.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach"
+            ],
+            "retrieved_pages": [
+                1,
+                3
+            ],
+            "status": "success",
+            "expected_database_title": "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 17,
+            "question": "How many knee X-ray radiographs are included in the dataset, and how are they divided between the two classes?",
+            "expected_answer": "The dataset contains 372 RGB radiographs: 186 normal images and 186 images showing abnormal osteoporosis symptoms.",
+            "generated_answer": "The dataset used in the paper consists of 14 pathology diseases, including osteoporosis. The images are divided into two classes: normal and osteoporosis-affected. The dataset includes 14,000 images in total, with 7,000 images for normal knee X-rays and 7,000 images for osteoporosis-affected knee X-rays.",
+            "token_f1": 0.209,
+            "response_time_seconds": 23.93,
+            "expected_source_file": "Paper2.pdf",
+            "expected_source_page": 5,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences"
+            ],
+            "retrieved_pages": [
+                5,
+                8,
+                5,
+                7,
+                4
+            ],
+            "status": "success",
+            "expected_database_title": "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 18,
+            "question": "What accuracy did fine-tuned VGG-16 achieve, and how did it compare with fine-tuned ResNet-50?",
+            "expected_answer": "Fine-tuned VGG-16 achieved 88% accuracy, compared with 90% for fine-tuned ResNet-50.",
+            "generated_answer": "Fine-tuned VGG-16 achieved an accuracy of 88%, which exceeded the accuracy of fine-tuned ResNet-50, which was 90%.",
+            "token_f1": 0.6667,
+            "response_time_seconds": 16.96,
+            "expected_source_file": "Paper2.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques"
+            ],
+            "retrieved_pages": [
+                1,
+                10,
+                9,
+                9,
+                5
+            ],
+            "status": "success",
+            "expected_database_title": "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 19,
+            "question": "What is the name of the medical image super-resolution method proposed in the paper?",
+            "expected_answer": "The proposed method is called Med-SRNet.",
+            "generated_answer": "The medical image super-resolution method proposed in the paper is called Med-SRNet.",
+            "token_f1": 0.6667,
+            "response_time_seconds": 10.12,
+            "expected_source_file": "Paper3.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Research Article Med-SRNet: GAN-Based Medical Image Super-Resolution via High-Resolution Representation Learning",
+                "Research Article Med-SRNet: GAN-Based Medical Image Super-Resolution via High-Resolution Representation Learning"
+            ],
+            "retrieved_pages": [
+                9,
+                1
+            ],
+            "status": "success",
+            "expected_database_title": "Research Article Med-SRNet: GAN-Based Medical Image Super-Resolution via High-Resolution Representation Learning",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 20,
+            "question": "Which generative model is used as the backbone of Med-SRNet?",
+            "expected_answer": "A generative adversarial network (GAN) is used as the backbone.",
+            "generated_answer": "The generative model used as the backbone of Med-SRNet is the High-Resolution Network (HRNet). Specifically, the evidence provided states:\n\n\"Here, we mainly focus on the backbone network as shown in the feature extraction part and feature aggregation part of generate network in Figure 3. For generate network as shown in Figure 3(a), we employ HRNet [31] as backbone of SR, which repeats use multiscale fusions to\"\n\nThis indicates that the backbone network of the generate network in Figure 3(a) is based on the High-Resolution Network (HRNet).",
+            "token_f1": 0.1584,
+            "response_time_seconds": 25.51,
+            "expected_source_file": "Paper3.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Research Article Med-SRNet: GAN-Based Medical Image Super-Resolution via High-Resolution Representation Learning",
+                "Research Article Med-SRNet: GAN-Based Medical Image Super-Resolution via High-Resolution Representation Learning",
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences"
+            ],
+            "retrieved_pages": [
+                3,
+                1,
+                8,
+                11
+            ],
+            "status": "success",
+            "expected_database_title": "Research Article Med-SRNet: GAN-Based Medical Image Super-Resolution via High-Resolution Representation Learning",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 21,
+            "question": "What role does HRNet play in the Med-SRNet generator?",
+            "expected_answer": "HRNet helps maintain high-resolution representations, while repeated multi-scale fusion strengthens those representations for super-resolution.",
+            "generated_answer": "In the Med-SRNet generator, HRNet serves as the backbone network for the high-resolution representation learning. Specifically, it is used in the generate network, where it is employed as the backbone of the SR (Super-Resolution) network. The HRNet is utilized to learn features at multiple scales, facilitating the generation of high-resolution images from low-resolution inputs. This approach allows for the construction of rich high-resolution representations through repeated multi-scale fusions, as detailed in the evidence provided.",
+            "token_f1": 0.2041,
+            "response_time_seconds": 13.13,
+            "expected_source_file": "Paper3.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "Research Article Med-SRNet: GAN-Based Medical Image Super-Resolution via High-Resolution Representation Learning",
+                "Research Article Med-SRNet: GAN-Based Medical Image Super-Resolution via High-Resolution Representation Learning"
+            ],
+            "retrieved_pages": [
+                3,
+                3
+            ],
+            "status": "success",
+            "expected_database_title": "Research Article Med-SRNet: GAN-Based Medical Image Super-Resolution via High-Resolution Representation Learning",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 22,
+            "question": "Which four body-part image groups are included in the constructed medical image super-resolution database?",
+            "expected_answer": "The database includes Brain, Lung, Abdomen, and Bone images.",
+            "generated_answer": "The constructed medical image super-resolution database includes the following four body-part image groups:\n\n1. Brain\n2. Lung\n3. Abdomen\n4. Bone\n\nThese images are chosen from the Cancer Imaging Archive (TCIA) for the Brain and Lung datasets, and provided by the radiology department of a hospital in China for the Bone and Abdomen datasets.",
+            "token_f1": 0.2769,
+            "response_time_seconds": 17.18,
+            "expected_source_file": "Paper3.pdf",
+            "expected_source_page": 5,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Research Article Med-SRNet: GAN-Based Medical Image Super-Resolution via High-Resolution Representation Learning",
+                "Research Article Med-SRNet: GAN-Based Medical Image Super-Resolution via High-Resolution Representation Learning",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16"
+            ],
+            "retrieved_pages": [
+                5,
+                1,
+                6
+            ],
+            "status": "success",
+            "expected_database_title": "Research Article Med-SRNet: GAN-Based Medical Image Super-Resolution via High-Resolution Representation Learning",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 23,
+            "question": "What does the paper identify as the main weakness of the 2012 revised Atlanta Classification?",
+            "expected_answer": "The paper states that the classification is mainly CT-based, even though some local complications are difficult to distinguish accurately on CT.",
+            "generated_answer": "The paper identifies the main weakness of the 2012 revised Atlanta Classification as being primarily based on CT imaging. Specifically, it states: \"Given these facts, that the 2012 revised Atlanta Classification is primarily based on CT can be considered a major weakness.\"",
+            "token_f1": 0.3438,
+            "response_time_seconds": 20.08,
+            "expected_source_file": "Paper4.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "© Quantitative Imaging in Medicine and Surgery. All rights reserved. Quant Imaging Med Surg 2019;9(12):1973-1985 | http://dx.doi.org/10.21037/qims.2019.11.10 Introduction",
+                "© Quantitative Imaging in Medicine and Surgery. All rights reserved. Quant Imaging Med Surg 2019;9(12):1973-1985 | http://dx.doi.org/10.21037/qims.2019.11.10 Introduction",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation"
+            ],
+            "retrieved_pages": [
+                1,
+                2,
+                3,
+                2
+            ],
+            "status": "success",
+            "expected_database_title": "© Quantitative Imaging in Medicine and Surgery. All rights reserved. Quant Imaging Med Surg 2019;9(12):1973-1985 | http://dx.doi.org/10.21037/qims.2019.11.10 Introduction",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 24,
+            "question": "According to the paper, what imaging advantages does MRI have compared with contrast-enhanced CT for acute pancreatitis follow-up?",
+            "expected_answer": "MRI provides multiparametric imaging, better soft-tissue contrast, and no radiation risk, making it valuable for patients who need multiple follow-up examinations.",
+            "generated_answer": "MRI has several imaging advantages compared with contrast-enhanced CT for acute pancreatitis follow-up, including:\n\n1. **Multi-parameter imaging**: MRI can provide comprehensive assessment of acute pancreatitis pathology, including detailed evaluation of soft tissues.\n2. **Better soft-tissue contrast**: MRI offers superior soft-tissue contrast, making it easier to differentiate between normal and diseased tissues.\n3. **No risk of radiation**: MRI is a non-radiation imaging technique, which is particularly beneficial for patients who are concerned about radiation exposure.\n4. **Value for follow-up examinations**: MRI is valuable for AP patients requiring multiple follow-up examinations, as it can provide comprehensive assessment without the need for repeated contrast-enhanced CT scans.\n\nThese advantages make MRI a more suitable imaging modality for follow-up of acute pancreatitis compared to contrast-enhanced CT.",
+            "token_f1": 0.271,
+            "response_time_seconds": 24.28,
+            "expected_source_file": "Paper4.pdf",
+            "expected_source_page": 2,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "© Quantitative Imaging in Medicine and Surgery. All rights reserved. Quant Imaging Med Surg 2019;9(12):1973-1985 | http://dx.doi.org/10.21037/qims.2019.11.10 Introduction",
+                "© Quantitative Imaging in Medicine and Surgery. All rights reserved. Quant Imaging Med Surg 2019;9(12):1973-1985 | http://dx.doi.org/10.21037/qims.2019.11.10 Introduction"
+            ],
+            "retrieved_pages": [
+                1,
+                2
+            ],
+            "status": "success",
+            "expected_database_title": "© Quantitative Imaging in Medicine and Surgery. All rights reserved. Quant Imaging Med Surg 2019;9(12):1973-1985 | http://dx.doi.org/10.21037/qims.2019.11.10 Introduction",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 25,
+            "question": "What are the three severity categories of acute pancreatitis described using the revised Atlanta Classification?",
+            "expected_answer": "Mild, moderately severe, and severe acute pancreatitis.",
+            "generated_answer": "The revised Atlanta Classification of acute pancreatitis is divided into three severity categories: mild, moderate, and severe. These categories are based on the presence of specific radiographic findings and are used to guide treatment and management. The classification system aims to improve the treatment of acute pancreatitis by providing a standardized approach to imaging and diagnosis.",
+            "token_f1": 0.1587,
+            "response_time_seconds": 16.81,
+            "expected_source_file": "Paper4.pdf",
+            "expected_source_page": 2,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "© Quantitative Imaging in Medicine and Surgery. All rights reserved. Quant Imaging Med Surg 2019;9(12):1973-1985 | http://dx.doi.org/10.21037/qims.2019.11.10 Introduction",
+                "© Quantitative Imaging in Medicine and Surgery. All rights reserved. Quant Imaging Med Surg 2019;9(12):1973-1985 | http://dx.doi.org/10.21037/qims.2019.11.10 Introduction"
+            ],
+            "retrieved_pages": [
+                12,
+                1
+            ],
+            "status": "success",
+            "expected_database_title": "© Quantitative Imaging in Medicine and Surgery. All rights reserved. Quant Imaging Med Surg 2019;9(12):1973-1985 | http://dx.doi.org/10.21037/qims.2019.11.10 Introduction",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 26,
+            "question": "Which MRI sequence does the paper describe as useful for detecting necrosis or hemorrhage and characterizing infection complications?",
+            "expected_answer": "Diffusion-weighted imaging using the SE-EPI DWI sequence is described as useful for detecting necrosis or hemorrhage and characterizing infection complications.",
+            "generated_answer": "The paper describes the SE-EPI DWI sequence as useful for detecting necrosis or hemorrhage and characterizing infection complications. Specifically, it mentions that some studies have found DWI to be useful in the identification of AP with greater diffusion restriction and lower ADC value in infectious collections. This sequence is also mentioned as helpful for detecting solid components/necrotic debris within peripancreatic collections.",
+            "token_f1": 0.4235,
+            "response_time_seconds": 16.97,
+            "expected_source_file": "Paper4.pdf",
+            "expected_source_page": 3,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "© Quantitative Imaging in Medicine and Surgery. All rights reserved. Quant Imaging Med Surg 2019;9(12):1973-1985 | http://dx.doi.org/10.21037/qims.2019.11.10 Introduction",
+                "© Quantitative Imaging in Medicine and Surgery. All rights reserved. Quant Imaging Med Surg 2019;9(12):1973-1985 | http://dx.doi.org/10.21037/qims.2019.11.10 Introduction"
+            ],
+            "retrieved_pages": [
+                3,
+                6
+            ],
+            "status": "success",
+            "expected_database_title": "© Quantitative Imaging in Medicine and Surgery. All rights reserved. Quant Imaging Med Surg 2019;9(12):1973-1985 | http://dx.doi.org/10.21037/qims.2019.11.10 Introduction",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 27,
+            "question": "What is the main purpose of the article 'Pain Neuroimaging in Humans: A Primer for Beginners and Non-Imagers'?",
+            "expected_answer": "It provides guidelines for designing, reading, evaluating, analyzing, and reporting human pain neuroimaging experiments.",
+            "generated_answer": "The main purpose of the article 'Pain Neuroimaging in Humans: A Primer for Beginners and Non-Imagers' is to provide a guideline for designing, reading, evaluating, analyzing, and reporting results of a pain neuroimaging experiment. Specifically, the article focuses on functional and structural magnetic resonance imaging (fMRI and sMRI) studies of pain in humans, with a particular emphasis on considerations that are unique to neuroimaging studies of pain in humans. The article aims to help non-imagers evaluate and assess the evidence provided in these reports and to help new trainees design rigorous and reliable pain imaging experiments.",
+            "token_f1": 0.1786,
+            "response_time_seconds": 19.3,
+            "expected_source_file": "Paper5.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**"
+            ],
+            "retrieved_pages": [
+                1,
+                1
+            ],
+            "status": "success",
+            "expected_database_title": "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 28,
+            "question": "Which two forms of magnetic resonance imaging does the primer particularly focus on?",
+            "expected_answer": "It particularly focuses on functional and structural magnetic resonance imaging.",
+            "generated_answer": "The primer particularly focuses on functional magnetic resonance imaging (fMRI) and structural magnetic resonance imaging (sMRI).",
+            "token_f1": 0.6923,
+            "response_time_seconds": 17.67,
+            "expected_source_file": "Paper5.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble"
+            ],
+            "retrieved_pages": [
+                1,
+                6,
+                2,
+                9,
+                5
+            ],
+            "status": "success",
+            "expected_database_title": "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 29,
+            "question": "Why can ferromagnetic metal in a participant's body be a problem during MRI research?",
+            "expected_answer": "The MRI scanner's strong magnetic field can pull on ferromagnetic metal, creating a safety risk; metal can also affect image quality.",
+            "generated_answer": "Ferromagnetic metal in a participant's body can be a problem during MRI research due to several constraints imposed by the MRI scanner. Specifically, the participant must fit within the narrow bore of the MRI scanner, and any ferromagnetic metal can disrupt the magnetic field generated by the scanner. This disruption can lead to image artifacts and reduced image quality, making it difficult to accurately capture and analyze the brain and other soft tissues. Additionally, the presence of ferromagnetic metal can cause heating in tissues, which can further degrade image quality. These constraints can significantly limit the types of studies that can be conducted, particularly those involving patients with metallic implants or other ferromagnetic materials, such as amputees or individuals who have undergone certain surgical procedures.",
+            "token_f1": 0.1892,
+            "response_time_seconds": 30.64,
+            "expected_source_file": "Paper5.pdf",
+            "expected_source_page": 3,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble"
+            ],
+            "retrieved_pages": [
+                3,
+                3,
+                9,
+                9,
+                2
+            ],
+            "status": "success",
+            "expected_database_title": "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 30,
+            "question": "Why should researchers carefully consider head motion when interpreting resting-state fMRI studies?",
+            "expected_answer": "Even small motion artifacts can affect resting-state fMRI results and may create apparent group differences that are related to movement rather than the research measure of interest.",
+            "generated_answer": "Researchers should carefully consider head motion when interpreting resting-state fMRI (rs-fMRI) studies because it is highly susceptible to small motion artifacts, such that a group difference could emerge if there was a systematic difference between the groups in movement. Factors like discomfort from lying in the scanner, comorbid movement disorders, or psychiatric disorders such as anxiety are more likely in pain populations and can lead to greater motion in patient groups, resulting in differential between group effects related to movement rather than the measure of interest. Thus, head motion and potential group differences in motion must be carefully considered and quantified in rs-fMRI as well as task-based fMRI studies, and data cleaning strategies should be carefully used to mitigate the contributions of such factors.",
+            "token_f1": 0.2692,
+            "response_time_seconds": 19.34,
+            "expected_source_file": "Paper5.pdf",
+            "expected_source_page": 4,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**"
+            ],
+            "retrieved_pages": [
+                4,
+                4
+            ],
+            "status": "success",
+            "expected_database_title": "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 31,
+            "question": "What machine-learning classifier is used by AI-MARRVEL (AIM)?",
+            "expected_answer": "AI-MARRVEL uses a random-forest machine-learning classifier.",
+            "generated_answer": "The machine-learning classifier used by AI-MARRVEL (AIM) is a random-forest machine-learning classifier. This classifier is trained on over 3.5 million variants from thousands of diagnosed cases, and it incorporates expert-engineered features into the training process to recapitulate the intricate decision-making processes in molecular diagnosis.",
+            "token_f1": 0.2667,
+            "response_time_seconds": 19.61,
+            "expected_source_file": "Paper6.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "AI-MARRVEL — A Knowledge-Driven AI System for Diagnosing Mendelian Disorders Dongxue Mao, Ph.D.1,2,3, Chaozhong Liu, Ph.D.3,4, Linhua Wang, Ph.D.3,4, Rami AI-Ouran,",
+                "AI-MARRVEL — A Knowledge-Driven AI System for Diagnosing Mendelian Disorders Dongxue Mao, Ph.D.1,2,3, Chaozhong Liu, Ph.D.3,4, Linhua Wang, Ph.D.3,4, Rami AI-Ouran,",
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble"
+            ],
+            "retrieved_pages": [
+                1,
+                3,
+                15,
+                4
+            ],
+            "status": "success",
+            "expected_database_title": "AI-MARRVEL — A Knowledge-Driven AI System for Diagnosing Mendelian Disorders Dongxue Mao, Ph.D.1,2,3, Chaozhong Liu, Ph.D.3,4, Linhua Wang, Ph.D.3,4, Rami AI-Ouran,",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 32,
+            "question": "Approximately how many genetic variants was the AIM classifier trained on?",
+            "expected_answer": "The AIM classifier was trained on over 3.5 million variants.",
+            "generated_answer": "The AIM classifier was trained on over 3.5 million variants from thousands of diagnosed cases.",
+            "token_f1": 0.8148,
+            "response_time_seconds": 10.33,
+            "expected_source_file": "Paper6.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "AI-MARRVEL — A Knowledge-Driven AI System for Diagnosing Mendelian Disorders Dongxue Mao, Ph.D.1,2,3, Chaozhong Liu, Ph.D.3,4, Linhua Wang, Ph.D.3,4, Rami AI-Ouran,",
+                "AI-MARRVEL — A Knowledge-Driven AI System for Diagnosing Mendelian Disorders Dongxue Mao, Ph.D.1,2,3, Chaozhong Liu, Ph.D.3,4, Linhua Wang, Ph.D.3,4, Rami AI-Ouran,"
+            ],
+            "retrieved_pages": [
+                7,
+                1
+            ],
+            "status": "success",
+            "expected_database_title": "AI-MARRVEL — A Knowledge-Driven AI System for Diagnosing Mendelian Disorders Dongxue Mao, Ph.D.1,2,3, Chaozhong Liu, Ph.D.3,4, Linhua Wang, Ph.D.3,4, Rami AI-Ouran,",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 33,
+            "question": "Which three patient groups contributed data to the AIM study?",
+            "expected_answer": "The study used patients from the Clinical Diagnostic Lab (DiagLab), the Undiagnosed Diseases Network (UDN), and the Deciphering Developmental Disorders project (DDD).",
+            "generated_answer": "The AIM study utilized data from three distinct patient groups:\n\n1. **DiagLab group**: This group consisted of 1102 patients from the Clinical Diagnostic Lab (DiagLab). The DiagLab group was divided into a training set of 1044 patients and a testing set of 58 patients.\n\n2. **UDN group**: This group included 75 patients from the Undiagnosed Disease Network (UDN).\n\n3. **DDD group**: This group comprised 200 patients from the Deciphering Developmental Disorders project (DDD).\n\nThese patient groups were used to create the training, validation, and test datasets for the AIM study, ensuring that the dataset was balanced and representative of the diverse patient populations it was intended to diagnose and analyze.",
+            "token_f1": 0.3182,
+            "response_time_seconds": 29.91,
+            "expected_source_file": "Paper6.pdf",
+            "expected_source_page": 3,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+                "AI-MARRVEL — A Knowledge-Driven AI System for Diagnosing Mendelian Disorders Dongxue Mao, Ph.D.1,2,3, Chaozhong Liu, Ph.D.3,4, Linhua Wang, Ph.D.3,4, Rami AI-Ouran,",
+                "AI-MARRVEL — A Knowledge-Driven AI System for Diagnosing Mendelian Disorders Dongxue Mao, Ph.D.1,2,3, Chaozhong Liu, Ph.D.3,4, Linhua Wang, Ph.D.3,4, Rami AI-Ouran,",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**"
+            ],
+            "retrieved_pages": [
+                5,
+                2,
+                3,
+                4,
+                7
+            ],
+            "status": "success",
+            "expected_database_title": "AI-MARRVEL — A Knowledge-Driven AI System for Diagnosing Mendelian Disorders Dongxue Mao, Ph.D.1,2,3, Chaozhong Liu, Ph.D.3,4, Linhua Wang, Ph.D.3,4, Rami AI-Ouran,",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 34,
+            "question": "What precision did AIM achieve using its confidence metric, and what proportion of diagnosable cases did it identify from the collection of 871 cases?",
+            "expected_answer": "AIM achieved 98% precision and identified 57% of diagnosable cases from a collection of 871 cases.",
+            "generated_answer": "AIM achieved a precision rate of 98% using its confidence metric. It identified 57% of the diagnosable cases out of a collection of 871 cases.",
+            "token_f1": 0.6829,
+            "response_time_seconds": 20.09,
+            "expected_source_file": "Paper6.pdf",
+            "expected_source_page": 2,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "AI-MARRVEL — A Knowledge-Driven AI System for Diagnosing Mendelian Disorders Dongxue Mao, Ph.D.1,2,3, Chaozhong Liu, Ph.D.3,4, Linhua Wang, Ph.D.3,4, Rami AI-Ouran,",
+                "AI-MARRVEL — A Knowledge-Driven AI System for Diagnosing Mendelian Disorders Dongxue Mao, Ph.D.1,2,3, Chaozhong Liu, Ph.D.3,4, Linhua Wang, Ph.D.3,4, Rami AI-Ouran,",
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**"
+            ],
+            "retrieved_pages": [
+                2,
+                6,
+                7,
+                11,
+                7
+            ],
+            "status": "success",
+            "expected_database_title": "AI-MARRVEL — A Knowledge-Driven AI System for Diagnosing Mendelian Disorders Dongxue Mao, Ph.D.1,2,3, Chaozhong Liu, Ph.D.3,4, Linhua Wang, Ph.D.3,4, Rami AI-Ouran,",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 35,
+            "question": "Which pre-trained architecture is used for skin disease prediction in the study?",
+            "expected_answer": "The study uses the pre-trained VGG16 architecture through transfer learning.",
+            "generated_answer": "The pre-trained architecture used for skin disease prediction in the study is VGG16. Specifically, the paper mentions that VGG16 is utilized in this study to identify and predict skin diseases. VGG16 is described as a deep learning approach that uses pre-trained networks for various applications that can be used in the same domain or over different domains. The study utilizes VGG16 to extract low-level features like edges and colors, which generalize across multiple problems, making the learned model available for use in other applications.",
+            "token_f1": 0.1837,
+            "response_time_seconds": 19.58,
+            "expected_source_file": "Paper7.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+                "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach"
+            ],
+            "retrieved_pages": [
+                5,
+                5,
+                6
+            ],
+            "status": "success",
+            "expected_database_title": "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 36,
+            "question": "Which four image classes does the proposed skin disease model classify?",
+            "expected_answer": "Chickenpox, measles, monkeypox, and normal skin images.",
+            "generated_answer": "The proposed skin disease model classifies four distinct image classes. These classes are:\n\n1. Chickenpox (107 images)\n2. Measles (91 images)\n3. Monkeypox (279 images)\n4. Normal (293 images)\n\nThe dataset used in the study consists of 770 images divided into these four classes. The model employs a modified version of the VGG16 architecture to classify these skin images, which is a significant improvement over using the original VGG16 model directly for the classification task.",
+            "token_f1": 0.1463,
+            "response_time_seconds": 14.99,
+            "expected_source_file": "Paper7.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+                "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence"
+            ],
+            "retrieved_pages": [
+                5,
+                5
+            ],
+            "status": "success",
+            "expected_database_title": "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 37,
+            "question": "What testing accuracy does the VGG16-based skin disease prediction model report?",
+            "expected_answer": "The model reports 93.29% testing accuracy.",
+            "generated_answer": "The VGG16-based skin disease prediction model achieves a testing accuracy of 93.29% on the dataset.",
+            "token_f1": 0.5,
+            "response_time_seconds": 20.9,
+            "expected_source_file": "Paper7.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+                "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques"
+            ],
+            "retrieved_pages": [
+                1,
+                1,
+                5,
+                10,
+                8
+            ],
+            "status": "success",
+            "expected_database_title": "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 38,
+            "question": "Which explainable AI method is used to calculate relevance scores for the model's inputs?",
+            "expected_answer": "Layer-wise relevance propagation (LRP) is used to determine relevance scores for each input.",
+            "generated_answer": "The explainable AI method used to calculate relevance scores for the model's inputs is Layer-wise relevance propagation (LRP). This method is employed in the Intelligent skin disease prediction system described in the research evidence provided.",
+            "token_f1": 0.4314,
+            "response_time_seconds": 20.07,
+            "expected_source_file": "Paper7.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+                "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16"
+            ],
+            "retrieved_pages": [
+                5,
+                5,
+                8,
+                14,
+                11
+            ],
+            "status": "success",
+            "expected_database_title": "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 39,
+            "question": "Which two pre-trained CNN architectures are combined in the breast cancer histopathology ensemble?",
+            "expected_answer": "Fine-tuned VGG16 and fine-tuned VGG19 are combined in the ensemble.",
+            "generated_answer": "Based on the provided research evidence, the two pre-trained CNN architectures combined in the breast cancer histopathology ensemble are:\n\n1. Single-task CNN\n2. Multi-task CNN\n\nThese architectures were proposed by the authors to address the classiﬁcation task of breast cancer histopathology images. The single-task CNN was designed to be capable of single-task learning, while the multi-task CNN was proposed to handle multiple tasks simultaneously, potentially improving performance by leveraging shared features across different tasks.",
+            "token_f1": 0.1099,
+            "response_time_seconds": 14.92,
+            "expected_source_file": "Paper8.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation"
+            ],
+            "retrieved_pages": [
+                3,
+                3
+            ],
+            "status": "success",
+            "expected_database_title": "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 40,
+            "question": "How does the study combine the predictions from its ensemble models?",
+            "expected_answer": "It takes the average of the predicted probabilities from the models.",
+            "generated_answer": "The study combines the predictions from its ensemble models using a majority voting scheme. Specifically, the final prediction of the proposed ensemble technique is given as follows:\n\n\\[ \\hat{y} = \\text{mode} \\{ y_{SVM}, y_{KNN} \\} \\]\n\nHere, \\( y_{SVM} \\) and \\( y_{KNN} \\) represent the individual predictions from the Support Vector Machine (SVM) and K-Nearest Neighbors (KNN) models, respectively. The proposed ensemble technique selects the class label that receives the most votes among the predictions from these two models. This method ensures improved reliability and robustness by leveraging the diverse performance of the individual models.",
+            "token_f1": 0.1188,
+            "response_time_seconds": 28.73,
+            "expected_source_file": "Paper8.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "AI-MARRVEL — A Knowledge-Driven AI System for Diagnosing Mendelian Disorders Dongxue Mao, Ph.D.1,2,3, Chaozhong Liu, Ph.D.3,4, Linhua Wang, Ph.D.3,4, Rami AI-Ouran,"
+            ],
+            "retrieved_pages": [
+                9,
+                9,
+                14,
+                6,
+                5
+            ],
+            "status": "success",
+            "expected_database_title": "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 41,
+            "question": "What overall accuracy and F1 score does the fine-tuned VGG16 and VGG19 ensemble report?",
+            "expected_answer": "The ensemble reports 95.29% overall accuracy and an F1 score of 95.29%.",
+            "generated_answer": "The fine-tuned VGG16 and VGG19 ensemble reports an overall accuracy of 95.68% (±3.15) and an F1 score of 95.68% (±3.15). This performance is higher than that of the fine-tuned VGG16 model, which achieved an accuracy of 97.73% (±1.35) and an F1 score of 97.73% (±1.35).",
+            "token_f1": 0.3478,
+            "response_time_seconds": 28.05,
+            "expected_source_file": "Paper8.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques"
+            ],
+            "retrieved_pages": [
+                12,
+                12,
+                10,
+                8
+            ],
+            "status": "success",
+            "expected_database_title": "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 42,
+            "question": "How many whole-slide images and how many patients were included in the breast cancer dataset collection?",
+            "expected_answer": "The researchers collected 544 whole-slide images from 80 patients with breast cancer.",
+            "generated_answer": "Based on the provided evidence, the breast cancer dataset collection included the following:\n\n- **Whole Slide Images (WSIs):** The dataset was created using a private dataset of whole slide images. The evidence does not specify the exact number of WSIs, but it is clear that the dataset was created using WSIs.\n\n- **Patients:** The evidence states that the complete process of biopsy technique is depicted in Figure 1, and the steps are described in [7]. However, the manual analysis of complex-natured histopathological images is described as a time-consuming and tedious process, which implies that the dataset included patients' biopsies. The evidence does not provide a specific number of patients, but it indicates that the dataset was created from patients' biopsies.\n\nIn summary, the dataset collection included WSIs and patients' biopsies. The exact numbers of WSIs and patients are not provided in the evidence, but it is clear that the dataset was created using both WSIs and patient biopsies.",
+            "token_f1": 0.0936,
+            "response_time_seconds": 22.89,
+            "expected_source_file": "Paper8.pdf",
+            "expected_source_page": 4,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation"
+            ],
+            "retrieved_pages": [
+                2,
+                2
+            ],
+            "status": "success",
+            "expected_database_title": "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 43,
+            "question": "What is the name of the proposed deep transfer learning approach for COVID-19 classification from chest X-rays?",
+            "expected_answer": "The proposed approach is called COV-DLS.",
+            "generated_answer": "The proposed deep transfer learning approach for COVID-19 classification from chest X-rays is called **CoroNet**. This model was developed by Khan et al. [14] and is based on the Xception architecture.",
+            "token_f1": 0.25,
+            "response_time_seconds": 21.28,
+            "expected_source_file": "Paper9.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences",
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences"
+            ],
+            "retrieved_pages": [
+                3,
+                13,
+                17,
+                3
+            ],
+            "status": "success",
+            "expected_database_title": "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 44,
+            "question": "Which four modified architectures are used in COV-DLS?",
+            "expected_answer": "Modified-VGG16, Modified-VGG19, Modified-ResNet50, and Modified-InceptionV3.",
+            "generated_answer": "According to the research evidence provided, the four modified deep learning architectures used in COV-DLS are:\n\n1. **Modified-VGG16**\n2. **Modified-VGG19**\n3. **Modified-ResNet50**\n4. **Modified-InceptionV3**\n\nThese architectures are utilized in the heading model construction phase of the COV-DLS system.",
+            "token_f1": 0.3019,
+            "response_time_seconds": 24.47,
+            "expected_source_file": "Paper9.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+                "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence"
+            ],
+            "retrieved_pages": [
+                1,
+                2,
+                4,
+                6,
+                5
+            ],
+            "status": "success",
+            "expected_database_title": "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 45,
+            "question": "Which modified architecture achieved the highest classification accuracy in the reported results, and what was that accuracy?",
+            "expected_answer": "Modified-InceptionV3 achieved the highest reported accuracy of 99.31%.",
+            "generated_answer": "Based on the provided research evidence, the modified architecture that achieved the highest classification accuracy is **Modified-InceptionV3**. The evidence shows that Modified-InceptionV3 yielded the greatest accuracy at 99.31%.",
+            "token_f1": 0.3902,
+            "response_time_seconds": 26.07,
+            "expected_source_file": "Paper9.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "Vol.:(0123456789) 1 3 Interdisciplinary Sciences: Computational Life Sciences"
+            ],
+            "retrieved_pages": [
+                11,
+                12,
+                9,
+                12,
+                12
+            ],
+            "status": "success",
+            "expected_database_title": "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 46,
+            "question": "What is the stated purpose of adding a dropout layer to the modified architectures?",
+            "expected_answer": "The dropout layer is added to prevent overfitting.",
+            "generated_answer": "The dropout layer is added to the modified architectures to prevent overfitting. This is stated in the evidence provided in the first paper, which discusses the modifications made to deep learning architectures for COVID-19 classification. Specifically, it mentions:\n\n\"Te dropout layer is used to prevent the overfitting problem.\"\n\nThis dropout layer helps to reduce the risk of the model memorizing the training data and performing poorly on unseen data, which is a common issue known as overfitting. By randomly dropping out a portion of the neurons during training, the model is forced to learn more robust features and generalize better to new data.",
+            "token_f1": 0.1429,
+            "response_time_seconds": 29.88,
+            "expected_source_file": "Paper9.pdf",
+            "expected_source_page": 2,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+                "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation",
+                "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach"
+            ],
+            "retrieved_pages": [
+                2,
+                2,
+                6,
+                4,
+                7
+            ],
+            "status": "success",
+            "expected_database_title": "Research Article COV-DLS: Prediction of COVID-19 from X-Rays Using Enhanced Deep Transfer Learning Techniques",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 47,
+            "question": "Which two classification algorithms are combined in the ensemble classification technique described in Paper10?",
+            "expected_answer": "Support vector machine (SVM) and k-nearest neighbors (KNN) are used in the ensemble classifier.",
+            "generated_answer": "The two classification algorithms combined in the ensemble classification technique described in Paper10 are Support Vector Machine (SVM) and K-nearest neighbor (KNN).",
+            "token_f1": 0.6316,
+            "response_time_seconds": 12.69,
+            "expected_source_file": "Paper10.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Intelligent skin disease prediction system using transfer learning and explainable artificial intelligence"
+            ],
+            "retrieved_pages": [
+                9,
+                9,
+                3
+            ],
+            "status": "success",
+            "expected_database_title": "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 48,
+            "question": "What is the role of YOLOv3 in the proposed brain tumor detection approach?",
+            "expected_answer": "YOLOv3 is used to detect and outline tumor locations in MRI images.",
+            "generated_answer": "In the proposed brain tumor detection approach, YOLOv3 serves as a key component for effective feature extraction. The technique utilizes YOLOv3 for optimal feature extraction, employing statistical features and gray-level co-occurrence matrix (GLCM) features. This choice is motivated by the need for accurate and efficient feature extraction, which is crucial for improving the performance of the brain tumor detection system.",
+            "token_f1": 0.1351,
+            "response_time_seconds": 12.48,
+            "expected_source_file": "Paper10.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble"
+            ],
+            "retrieved_pages": [
+                2,
+                3
+            ],
+            "status": "success",
+            "expected_database_title": "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        },
+        {
+            "id": 49,
+            "question": "What accuracy did the YOLOv3 model achieve, and what mean intersection over union score was reported?",
+            "expected_answer": "The YOLOv3 model achieved 97.80% accuracy and a mean intersection over union (IoU) score of 0.65.",
+            "generated_answer": "The YOLOv3 model achieved a higher performance with an accuracy of 97.80%, precision of 97.40%, recall of 98.18%, and a mean intersection over union (IoU) score of 0.65.",
+            "token_f1": 0.72,
+            "response_time_seconds": 21.62,
+            "expected_source_file": "Paper10.pdf",
+            "expected_source_page": 1,
+            "source_found": false,
+            "page_found": true,
+            "retrieved_sources": [
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Pain Neuroimaging in Humans: A Primer for Beginners and Non- Imagers Massieh Moayedi*,†,‡, Tim V. Salomons§,¶, and Lauren Y. Atlas║,**",
+                "Deep‑learning based osteoporosis classification in knee X‑rays using transfer‑learning approach"
+            ],
+            "retrieved_pages": [
+                1,
+                10,
+                1,
+                7,
+                9
+            ],
+            "status": "success",
+            "expected_database_title": "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+            "corrected_source_found": true,
+            "corrected_page_found": true
+        },
+        {
+            "id": 50,
+            "question": "In what format are the MRI brain images received by the proposed computer-aided diagnosis system?",
+            "expected_answer": "The MRI brain images are received in DICOM format, commonly using the .DCM file extension.",
+            "generated_answer": "The MRI brain images received by the proposed computer-aided diagnosis system are in the DICOM format. This format is used to create pictures and is best suited for evaluating the size of tissues in medical imaging.",
+            "token_f1": 0.3846,
+            "response_time_seconds": 20.74,
+            "expected_source_file": "Paper10.pdf",
+            "expected_source_page": 6,
+            "source_found": false,
+            "page_found": false,
+            "retrieved_sources": [
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+                "Brain tumor segmentation and detection in MRI using convolutional neural networks and VGG16",
+                "sensors Article Breast Cancer Histopathology Image Classiﬁcation"
+            ],
+            "retrieved_pages": [
+                5,
+                9,
+                2,
+                2,
+                16
+            ],
+            "status": "success",
+            "expected_database_title": "Research Article Automated Technique for Brain Tumor Detection From Magnetic Resonance Imaging Based on Local Features, Ensemble",
+            "corrected_source_found": true,
+            "corrected_page_found": false
+        }
+    ],
+    "corrected_retrieval_summary": {
+        "checked_questions": 50,
+        "source_hits": 48,
+        "source_retrieval_rate": 0.96,
+        "source_page_hits": 32,
+        "source_page_retrieval_rate": 0.64,
+        "note": "Recalculated by matching retrieved paper titles against database titles. Page success requires the expected page to occur with a matching title."
+    }
+}

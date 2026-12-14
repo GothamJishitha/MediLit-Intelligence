@@ -1,0 +1,354 @@
+{
+  "evaluation_questions": [
+    {
+      "id": 1,
+      "question": "What is the main objective of the research paper?",
+      "expected_answer": "The paper explores automated brain tumor detection and segmentation from MRI images using deep learning techniques, particularly CNN-based approaches.",
+      "source_file": "sample.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 2,
+      "question": "Which deep learning architecture is highlighted in the paper title?",
+      "expected_answer": "VGG16, a convolutional neural network architecture.",
+      "source_file": "sample.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 3,
+      "question": "What does mean Intersection over Union (mIoU) measure?",
+      "expected_answer": "mIoU measures the overlap between a predicted segmentation map and the ground-truth segmentation map.",
+      "source_file": "sample.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 4,
+      "question": "Which dataset is mentioned for training and evaluating the brain tumor detection model?",
+      "expected_answer": "The paper mentions the annotated BRATS 2020 dataset.",
+      "source_file": "sample.pdf",
+      "source_page": 3
+    },
+    {
+      "id": 5,
+      "question": "What is the purpose of the U-Net architecture in medical image segmentation?",
+      "expected_answer": "U-Net uses an encoder-decoder architecture with skip connections to retain high-resolution features and is used for medical image segmentation, including brain tumor segmentation.",
+      "source_file": "sample.pdf",
+      "source_page": 10
+    },
+    {
+      "id": 6,
+      "question": "How does a CNN classify an MRI image as tumor or non-tumor?",
+      "expected_answer": "Convolutional layers extract image features, and fully connected layers use those features to produce class scores for tumor and non-tumor classification.",
+      "source_file": "sample.pdf",
+      "source_page": 11
+    },
+    {
+      "id": 7,
+      "question": "How many raw MRI images does the paper mention in its dataset?",
+      "expected_answer": "The paper mentions 253 raw MRI images.",
+      "source_file": "sample.pdf",
+      "source_page": 21
+    },
+    {
+      "id": 8,
+      "question": "Where were the MRI images in the dataset obtained from?",
+      "expected_answer": "The paper states that the images came from Kaggle brain MRI datasets.",
+      "source_file": "sample.pdf",
+      "source_page": 21
+    },
+    {
+      "id": 9,
+      "question": "What average accuracy does the paper report for brain tumor identification?",
+      "expected_answer": "The paper reports an average accuracy of up to 97% in its discussion.",
+      "source_file": "sample.pdf",
+      "source_page": 26
+    },
+    {
+      "id": 10,
+      "question": "What accuracy results are reported for GoogLeNet and AlexNet?",
+      "expected_answer": "The paper reports 80% accuracy for GoogLeNet and 75% for AlexNet.",
+      "source_file": "sample.pdf",
+      "source_page": 28
+    },
+    {
+      "id": 11,
+      "question": "Which three CNN models are evaluated for detecting thoracic pathology diseases in chest X-rays?",
+      "expected_answer": "DenseNet121, ResNet50, and EfficientNetB1.",
+      "source_file": "Paper1.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 12,
+      "question": "How many thoracic pathology disease class labels does the study aim to detect?",
+      "expected_answer": "The study aims to detect 14 thoracic pathology disease class labels.",
+      "source_file": "Paper1.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 13,
+      "question": "Which chest X-ray dataset is used, and how many images does it contain according to the abstract?",
+      "expected_answer": "The study uses the Chest X-ray14 dataset containing 112,120 chest X-ray images.",
+      "source_file": "Paper1.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 14,
+      "question": "Which model performed best among the three evaluated models, and what AUROC scores did it obtain for hernia and emphysema?",
+      "expected_answer": "DenseNet121 performed best. Its AUROC scores were 0.9450 for hernia and 0.9120 for emphysema.",
+      "source_file": "Paper1.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 15,
+      "question": "Which model does the osteoporosis study propose using transfer learning?",
+      "expected_answer": "The study proposes ResNet-50 with transfer learning.",
+      "source_file": "Paper2.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 16,
+      "question": "What accuracy did the fine-tuned ResNet-50 model achieve for osteoporosis classification?",
+      "expected_answer": "The fine-tuned ResNet-50 model achieved 90% accuracy.",
+      "source_file": "Paper2.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 17,
+      "question": "How many knee X-ray radiographs are included in the dataset, and how are they divided between the two classes?",
+      "expected_answer": "The dataset contains 372 RGB radiographs: 186 normal images and 186 images showing abnormal osteoporosis symptoms.",
+      "source_file": "Paper2.pdf",
+      "source_page": 5
+    },
+    {
+      "id": 18,
+      "question": "What accuracy did fine-tuned VGG-16 achieve, and how did it compare with fine-tuned ResNet-50?",
+      "expected_answer": "Fine-tuned VGG-16 achieved 88% accuracy, compared with 90% for fine-tuned ResNet-50.",
+      "source_file": "Paper2.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 19,
+      "question": "What is the name of the medical image super-resolution method proposed in the paper?",
+      "expected_answer": "The proposed method is called Med-SRNet.",
+      "source_file": "Paper3.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 20,
+      "question": "Which generative model is used as the backbone of Med-SRNet?",
+      "expected_answer": "A generative adversarial network (GAN) is used as the backbone.",
+      "source_file": "Paper3.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 21,
+      "question": "What role does HRNet play in the Med-SRNet generator?",
+      "expected_answer": "HRNet helps maintain high-resolution representations, while repeated multi-scale fusion strengthens those representations for super-resolution.",
+      "source_file": "Paper3.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 22,
+      "question": "Which four body-part image groups are included in the constructed medical image super-resolution database?",
+      "expected_answer": "The database includes Brain, Lung, Abdomen, and Bone images.",
+      "source_file": "Paper3.pdf",
+      "source_page": 5
+    },
+    {
+      "id": 23,
+      "question": "What does the paper identify as the main weakness of the 2012 revised Atlanta Classification?",
+      "expected_answer": "The paper states that the classification is mainly CT-based, even though some local complications are difficult to distinguish accurately on CT.",
+      "source_file": "Paper4.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 24,
+      "question": "According to the paper, what imaging advantages does MRI have compared with contrast-enhanced CT for acute pancreatitis follow-up?",
+      "expected_answer": "MRI provides multiparametric imaging, better soft-tissue contrast, and no radiation risk, making it valuable for patients who need multiple follow-up examinations.",
+      "source_file": "Paper4.pdf",
+      "source_page": 2
+    },
+    {
+      "id": 25,
+      "question": "What are the three severity categories of acute pancreatitis described using the revised Atlanta Classification?",
+      "expected_answer": "Mild, moderately severe, and severe acute pancreatitis.",
+      "source_file": "Paper4.pdf",
+      "source_page": 2
+    },
+    {
+      "id": 26,
+      "question": "Which MRI sequence does the paper describe as useful for detecting necrosis or hemorrhage and characterizing infection complications?",
+      "expected_answer": "Diffusion-weighted imaging using the SE-EPI DWI sequence is described as useful for detecting necrosis or hemorrhage and characterizing infection complications.",
+      "source_file": "Paper4.pdf",
+      "source_page": 3
+    },
+    {
+      "id": 27,
+      "question": "What is the main purpose of the article 'Pain Neuroimaging in Humans: A Primer for Beginners and Non-Imagers'?",
+      "expected_answer": "It provides guidelines for designing, reading, evaluating, analyzing, and reporting human pain neuroimaging experiments.",
+      "source_file": "Paper5.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 28,
+      "question": "Which two forms of magnetic resonance imaging does the primer particularly focus on?",
+      "expected_answer": "It particularly focuses on functional and structural magnetic resonance imaging.",
+      "source_file": "Paper5.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 29,
+      "question": "Why can ferromagnetic metal in a participant's body be a problem during MRI research?",
+      "expected_answer": "The MRI scanner's strong magnetic field can pull on ferromagnetic metal, creating a safety risk; metal can also affect image quality.",
+      "source_file": "Paper5.pdf",
+      "source_page": 3
+    },
+    {
+      "id": 30,
+      "question": "Why should researchers carefully consider head motion when interpreting resting-state fMRI studies?",
+      "expected_answer": "Even small motion artifacts can affect resting-state fMRI results and may create apparent group differences that are related to movement rather than the research measure of interest.",
+      "source_file": "Paper5.pdf",
+      "source_page": 4
+    },
+    {
+      "id": 31,
+      "question": "What machine-learning classifier is used by AI-MARRVEL (AIM)?",
+      "expected_answer": "AI-MARRVEL uses a random-forest machine-learning classifier.",
+      "source_file": "Paper6.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 32,
+      "question": "Approximately how many genetic variants was the AIM classifier trained on?",
+      "expected_answer": "The AIM classifier was trained on over 3.5 million variants.",
+      "source_file": "Paper6.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 33,
+      "question": "Which three patient groups contributed data to the AIM study?",
+      "expected_answer": "The study used patients from the Clinical Diagnostic Lab (DiagLab), the Undiagnosed Diseases Network (UDN), and the Deciphering Developmental Disorders project (DDD).",
+      "source_file": "Paper6.pdf",
+      "source_page": 3
+    },
+    {
+      "id": 34,
+      "question": "What precision did AIM achieve using its confidence metric, and what proportion of diagnosable cases did it identify from the collection of 871 cases?",
+      "expected_answer": "AIM achieved 98% precision and identified 57% of diagnosable cases from a collection of 871 cases.",
+      "source_file": "Paper6.pdf",
+      "source_page": 2
+    },
+    {
+      "id": 35,
+      "question": "Which pre-trained architecture is used for skin disease prediction in the study?",
+      "expected_answer": "The study uses the pre-trained VGG16 architecture through transfer learning.",
+      "source_file": "Paper7.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 36,
+      "question": "Which four image classes does the proposed skin disease model classify?",
+      "expected_answer": "Chickenpox, measles, monkeypox, and normal skin images.",
+      "source_file": "Paper7.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 37,
+      "question": "What testing accuracy does the VGG16-based skin disease prediction model report?",
+      "expected_answer": "The model reports 93.29% testing accuracy.",
+      "source_file": "Paper7.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 38,
+      "question": "Which explainable AI method is used to calculate relevance scores for the model's inputs?",
+      "expected_answer": "Layer-wise relevance propagation (LRP) is used to determine relevance scores for each input.",
+      "source_file": "Paper7.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 39,
+      "question": "Which two pre-trained CNN architectures are combined in the breast cancer histopathology ensemble?",
+      "expected_answer": "Fine-tuned VGG16 and fine-tuned VGG19 are combined in the ensemble.",
+      "source_file": "Paper8.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 40,
+      "question": "How does the study combine the predictions from its ensemble models?",
+      "expected_answer": "It takes the average of the predicted probabilities from the models.",
+      "source_file": "Paper8.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 41,
+      "question": "What overall accuracy and F1 score does the fine-tuned VGG16 and VGG19 ensemble report?",
+      "expected_answer": "The ensemble reports 95.29% overall accuracy and an F1 score of 95.29%.",
+      "source_file": "Paper8.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 42,
+      "question": "How many whole-slide images and how many patients were included in the breast cancer dataset collection?",
+      "expected_answer": "The researchers collected 544 whole-slide images from 80 patients with breast cancer.",
+      "source_file": "Paper8.pdf",
+      "source_page": 4
+    },
+    {
+      "id": 43,
+      "question": "What is the name of the proposed deep transfer learning approach for COVID-19 classification from chest X-rays?",
+      "expected_answer": "The proposed approach is called COV-DLS.",
+      "source_file": "Paper9.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 44,
+      "question": "Which four modified architectures are used in COV-DLS?",
+      "expected_answer": "Modified-VGG16, Modified-VGG19, Modified-ResNet50, and Modified-InceptionV3.",
+      "source_file": "Paper9.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 45,
+      "question": "Which modified architecture achieved the highest classification accuracy in the reported results, and what was that accuracy?",
+      "expected_answer": "Modified-InceptionV3 achieved the highest reported accuracy of 99.31%.",
+      "source_file": "Paper9.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 46,
+      "question": "What is the stated purpose of adding a dropout layer to the modified architectures?",
+      "expected_answer": "The dropout layer is added to prevent overfitting.",
+      "source_file": "Paper9.pdf",
+      "source_page": 2
+    },
+    {
+      "id": 47,
+      "question": "Which two classification algorithms are combined in the ensemble classification technique described in Paper10?",
+      "expected_answer": "Support vector machine (SVM) and k-nearest neighbors (KNN) are used in the ensemble classifier.",
+      "source_file": "Paper10.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 48,
+      "question": "What is the role of YOLOv3 in the proposed brain tumor detection approach?",
+      "expected_answer": "YOLOv3 is used to detect and outline tumor locations in MRI images.",
+      "source_file": "Paper10.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 49,
+      "question": "What accuracy did the YOLOv3 model achieve, and what mean intersection over union score was reported?",
+      "expected_answer": "The YOLOv3 model achieved 97.80% accuracy and a mean intersection over union (IoU) score of 0.65.",
+      "source_file": "Paper10.pdf",
+      "source_page": 1
+    },
+    {
+      "id": 50,
+      "question": "In what format are the MRI brain images received by the proposed computer-aided diagnosis system?",
+      "expected_answer": "The MRI brain images are received in DICOM format, commonly using the .DCM file extension.",
+      "source_file": "Paper10.pdf",
+      "source_page": 6
+    }
+  ]
+}
