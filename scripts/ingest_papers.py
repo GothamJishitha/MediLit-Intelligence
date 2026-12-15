@@ -1,6 +1,21 @@
 
 from pathlib import Path
 import sqlite3
+import sys
+
+# --------------------------------------------------
+# PROJECT PATH
+# --------------------------------------------------
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+sys.path.insert(0, str(PROJECT_ROOT))
+
+RAW_FOLDER = PROJECT_ROOT / "data" / "raw"
+
+# --------------------------------------------------
+# DATABASE IMPORTS
+# --------------------------------------------------
 
 from src.database_manager import (
     create_research_papers_table,
@@ -8,29 +23,39 @@ from src.database_manager import (
     DATABASE_PATH
 )
 
-# Folder containing research papers
-BASE_DIR = Path(__file__).resolve().parent
-RAW_FOLDER = BASE_DIR / "data" / "raw"
 
+# --------------------------------------------------
+# INGEST ALL PAPERS
+# --------------------------------------------------
 
 def ingest_all_papers():
+
     print("\nMEDILIT - BATCH PAPER INGESTION")
     print("=" * 50)
 
-    # Ensure database table exists
+    print(f"Project root: {PROJECT_ROOT}")
+    print(f"PDF folder: {RAW_FOLDER}")
+
+    if not RAW_FOLDER.exists():
+        print("ERROR: data/raw folder does not exist!")
+        return
+
     create_research_papers_table()
 
-    # Find all PDF files
+    # Find PDF files
     pdf_files = sorted(RAW_FOLDER.glob("*.pdf"))
 
     if not pdf_files:
         print("No PDF files found in data/raw/")
         return
 
+    print(f"Found {len(pdf_files)} PDF files.")
+
     successful = 0
     failed = []
 
     for index, pdf_path in enumerate(pdf_files, start=1):
+
         print(f"\n[{index}/{len(pdf_files)}] Processing: {pdf_path.name}")
 
         try:
@@ -42,8 +67,11 @@ def ingest_all_papers():
             failed.append((pdf_path.name, str(error)))
             print(f"Status: Failed - {error}")
 
-    # Verify database contents
-    connection = sqlite3.connect(DATABASE_PATH)
+    # --------------------------------------------------
+    # DATABASE VERIFICATION
+    # --------------------------------------------------
+
+    connection = sqlite3.connect(str(DATABASE_PATH))
     cursor = connection.cursor()
 
     cursor.execute("""
@@ -55,9 +83,14 @@ def ingest_all_papers():
     total_papers = cursor.fetchone()[0]
     connection.close()
 
+    # --------------------------------------------------
+    # SUMMARY
+    # --------------------------------------------------
+
     print("\n" + "=" * 50)
     print("INGESTION SUMMARY")
     print("=" * 50)
+
     print(f"PDF files found: {len(pdf_files)}")
     print(f"Successfully processed: {successful}")
     print(f"Failed: {len(failed)}")

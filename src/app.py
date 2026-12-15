@@ -6,6 +6,16 @@ import json
 import sqlite3
 from pathlib import Path
 
+# Resolve all project paths from the repository root.
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+SRC_DIR = PROJECT_ROOT / "src"
+SCRIPTS_DIR = PROJECT_ROOT / "scripts"
+
+# Make project modules importable when Streamlit runs src/app.py.
+for import_path in (PROJECT_ROOT, SRC_DIR, SCRIPTS_DIR):
+    if str(import_path) not in sys.path:
+        sys.path.insert(0, str(import_path))
+
 import numpy as np
 
 
@@ -13,18 +23,13 @@ import numpy as np
 # 1. PROJECT CONFIGURATION
 # ============================================================
 
-BASE_DIR = Path(__file__).resolve().parent
-SRC_DIR = BASE_DIR / "src"
+BASE_DIR = PROJECT_ROOT
 RAW_DIR = BASE_DIR / "data" / "raw"
 CACHE_DIR = BASE_DIR / "data" / "cache"
 RESULTS_DIR = BASE_DIR / "data" / "evaluation" / "results"
-
 DATABASE_PATH = BASE_DIR / "database" / "medilit.db"
 
 RAW_DIR.mkdir(parents=True, exist_ok=True)
-
-if str(SRC_DIR) not in sys.path:
-    sys.path.insert(0, str(SRC_DIR))
 
 
 # ============================================================
